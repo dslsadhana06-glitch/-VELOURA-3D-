@@ -1,0 +1,6 @@
+{
+  "name": "CINEVERSE 3D",
+  "description": "Luxury dark-mode 3D IMAX cinema booking experience for ECLIPSE: HORIZON with interactive seat selection and eye-level auditorium preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
